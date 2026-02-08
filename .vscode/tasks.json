@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Initialize Playwright Project",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"playwright",
+				"init"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
